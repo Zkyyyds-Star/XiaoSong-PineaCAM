@@ -1,0 +1,31 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Runtime data, vendor models and device identity material
+.local/
+.env
+.env.*
+*.key
+*.pem
+*.onnx
+*.mud
+*.cvimodel
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.wav
+*.pcm
+*.npy
+*.npz
+*.zip
+config/*.local.json
+assets/voice/
+assets/words/
+tools/fixtures/partners/

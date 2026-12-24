@@ -1,0 +1,15 @@
+id: xiaosong
+name: Xiaosong
+name[zh]: 小松
+version: 0.6.3
+icon: icon.png
+author: Xiaosong
+desc: Reminders, messages and shared notes
+desc[zh]: 星光小精灵 · 家庭与办公室的触屏语音助手
+files:
+  - main.py
+  - xiaosong
+  - config
+  - assets
+  - icon.png
+  - app.yaml

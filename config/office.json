@@ -1,0 +1,83 @@
+{
+  "scene": "office",
+  "scene_name": "办公室",
+  "timezone": "Asia/Shanghai",
+  "data_dir": "../.local/data",
+  "members": [
+    {
+      "id": "lin",
+      "name": "小林",
+      "address": "小林主人",
+      "aliases": [
+        "林工",
+        "林老师"
+      ]
+    },
+    {
+      "id": "min",
+      "name": "王敏",
+      "aliases": [
+        "王工",
+        "小王"
+      ]
+    },
+    {
+      "id": "wei",
+      "name": "王伟",
+      "aliases": [
+        "王经理",
+        "小王"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "speaker": "lin",
+      "alias": "主管",
+      "target": "wei"
+    },
+    {
+      "speaker": "wei",
+      "alias": "助理",
+      "target": "min"
+    }
+  ],
+  "item_aliases": {
+    "电脑": "笔记本",
+    "笔记本电脑": "笔记本",
+    "会议电脑": "会议用的笔记本",
+    "资料": "演示资料"
+  },
+  "stable_seconds": 0.8,
+  "leave_seconds": 3,
+  "frame_timeout": 1.5,
+  "vision": {"clear_buffer": false},
+  "audio": {
+    "wake_phrases": ["xiao3 song1", "ni3 hao3 xiao3 song1", "xiao3 song1 xiao3 song1"],
+    "wake_thresholds": [0.50, 0.30, 0.33],
+    "wake_threshold": 0.50,
+    "wake_settle_frames": 2,
+    "reuse_tts": true,
+    "vad_rms": 250,
+    "start_timeout_ms": 6000,
+    "silence_ms": 1200
+  },
+  "speaker": {"enabled": true, "threshold": 0.52, "margin": 0.09},
+  "cloud": {
+    "enabled": true,
+    "realtime": true,
+    "primary_intent": true,
+    "replies": true,
+    "reply_timeout": 5,
+    "model": "MiniCPM5-15B-A2.5B",
+    "timeout": 14
+  },
+  "city": "西安市",
+  "weather": {
+    "provider": "open-meteo",
+    "latitude": 34.26,
+    "longitude": 108.93,
+    "threshold": 0.6,
+    "enabled": true
+  }
+}

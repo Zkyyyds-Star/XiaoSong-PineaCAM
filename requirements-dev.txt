@@ -1,0 +1,4 @@
+# Offline tests and the desktop UI preview. The device also needs MaixPy.
+numpy>=1.24
+Pillow>=10
+tzdata>=2023.3; platform_system == "Windows"
